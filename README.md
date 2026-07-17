@@ -419,12 +419,6 @@ Stage 2/3  Student + RBND
 Stage 3/3  Dual-Path Fusion
 ```
 
-After training, only the final Full Model result is printed:
-
-```text
-Dual-Path Fusion (Full Model)    RMSE=0.8901 MAE=0.6547 PCC=0.9472 R2=0.8969
-```
-
 Minor numerical differences may occur across hardware and software environments.
 
 ---
