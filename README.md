@@ -434,7 +434,7 @@ Minor numerical differences may occur across hardware and software environments.
 Results are saved under:
 
 ```text
-./output/cdr_to_z_seed42/
+./output/cdr_to_z/
 ```
 
 ### `metrics_random_9_1.csv`
@@ -449,7 +449,7 @@ Dual-Path Fusion (Full Model)
 
 Only the Full Model result is printed in the terminal, but all three results are retained in the CSV file.
 
-### `random_split_seed42/split.npz`
+### `random_split/split.npz`
 
 This file stores:
 
